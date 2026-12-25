@@ -1,0 +1,185 @@
+{
+  "breath": {
+    "subtitle": "subtitles.theforgotten.breath",
+    "sounds": [
+      {
+        "name": "theforgotten:breath1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "theforgotten:breath2",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "theforgotten:breath3",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "step_soft": {
+    "subtitle": "subtitles.theforgotten.step_soft",
+    "sounds": [
+      {
+        "name": "theforgotten:step_soft1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_soft2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_soft3",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_soft4",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "step_hard": {
+    "subtitle": "subtitles.theforgotten.step_hard",
+    "sounds": [
+      {
+        "name": "theforgotten:step_hard1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_hard2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_hard3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "step_wood": {
+    "subtitle": "subtitles.theforgotten.step_wood",
+    "sounds": [
+      {
+        "name": "theforgotten:step_wood1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_wood2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:step_wood3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "run": {
+    "subtitle": "subtitles.theforgotten.run",
+    "sounds": [
+      {
+        "name": "theforgotten:run1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "theforgotten:run2",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "theforgotten:run3",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "theforgotten:run4",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "branch": {
+    "subtitle": "subtitles.theforgotten.branch",
+    "sounds": [
+      {
+        "name": "theforgotten:branch1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "theforgotten:branch2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "theforgotten:branch3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "theforgotten:branch4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "scream_far": {
+    "subtitle": "subtitles.theforgotten.scream_far",
+    "sounds": [
+      {
+        "name": "theforgotten:scream_far1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "theforgotten:scream_far2",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "whisper": {
+    "subtitle": "subtitles.theforgotten.whisper",
+    "sounds": [
+      {
+        "name": "theforgotten:whisper1",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "theforgotten:whisper2",
+        "attenuation_distance": 12
+      },
+      {
+        "name": "theforgotten:whisper3",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "observe": {
+    "subtitle": "subtitles.theforgotten.observe",
+    "sounds": [
+      {
+        "name": "theforgotten:observe1",
+        "attenuation_distance": 48
+      },
+      {
+        "name": "theforgotten:observe2",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "vanish": {
+    "subtitle": "subtitles.theforgotten.vanish",
+    "sounds": [
+      {
+        "name": "theforgotten:vanish1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "theforgotten:vanish2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "attack": {
+    "subtitle": "subtitles.theforgotten.attack",
+    "sounds": [
+      {
+        "name": "theforgotten:attack1",
+        "attenuation_distance": 16
+      },
+      {
+        "name": "theforgotten:attack2",
+        "attenuation_distance": 16
+      }
+    ]
+  }
+}
